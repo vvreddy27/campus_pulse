@@ -1,18 +1,7 @@
-# Python & Virtual Environment
+node_modules/
+__pycache__/
+*.pyc
 .venv/
 venv/
-env/
-__pycache__/
-*.py[cod]
-*$py.class
-.pytest_cache/
-.coverage
-htmlcov/
-
-# OS & Editor
-.DS_Store
-.vscode/
-.idea/
-
-# Logs
-*.log
+.env
+.streamlit/secrets.toml
